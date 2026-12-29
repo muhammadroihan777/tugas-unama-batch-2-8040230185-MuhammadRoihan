@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Kelas — UNAMA Batch 2</title>
+  <link rel="stylesheet" href="./output.css">
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
+  <!-- Hero Section -->
+  <header class="bg-gradient-to-br from-blue-900 via-blue-800 to-sky-700 text-white">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="max-w-3xl space-y-4">
+        <span class="inline-flex items-center rounded-full bg-white/15 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-sky-100 ring-1 ring-inset ring-white/25">
+          UNAMA Batch 2 · Fullstack Developer
+        </span>
+        <h1 class="text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">
+          Katalog Kelas Pengembangan Web
+        </h1>
+        <p class="text-base leading-relaxed text-blue-100 sm:text-lg">
+          Pilih jalur belajar terstruktur mulai dari fondasi HTML, CSS, Tailwind CSS, hingga JavaScript, DOM, dan React.
+          Setiap sesi dirancang berbasis praktik langsung dengan mentor.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a
+            href="#daftar-kelas"
+            class="inline-flex items-center rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-blue-900 shadow-sm transition hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            Jelajahi 6 Kelas
+          </a>
+          <a
+            href="#info-pendaftaran"
+            class="inline-flex items-center rounded-lg border border-white/40 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            Info Pendaftaran
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    <!-- Judul & Ringkasan Katalog -->
+    <section id="daftar-kelas" aria-labelledby="judul-katalog">
+      <div class="mb-8 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <h2 id="judul-katalog" class="text-2xl font-bold tracking-tight text-slate-900">
+            Daftar Kelas Tersedia
+          </h2>
+          <p class="mt-1 text-sm text-slate-600">
+            Enam kelas inti dengan durasi 90–120 menit per pertemuan.
+          </p>
+        </div>
+        <span class="inline-flex w-fit items-center rounded-md bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700 border border-blue-200">
+          Total: 6 Kelas Aktif
+        </span>
+      </div>
+
+      <!-- Grid Responsif Mobile-First: 1 kolom default, 2 pada sm, 3 pada lg -->
+      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Kartu 1: HTML Dasar -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-orange-100 px-3 py-1 text-xs font-semibold text-orange-800">
+                Fondasi
+              </span>
+              <span class="text-xs font-semibold text-slate-500">90 menit</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900">HTML Dasar</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Memahami struktur dokumen HTML5, heading, daftar, tautan, gambar, serta elemen semantik untuk konten web yang aksesibel.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-xs font-medium text-slate-500">Level: Pemula</span>
+            <a
+              href="#info-pendaftaran"
+              class="inline-flex items-center rounded-lg bg-blue-700 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+            >
+              Daftar Kelas
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu 2: CSS Dasar -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold text-sky-800">
+                Styling
+              </span>
+              <span class="text-xs font-semibold text-slate-500">90 menit</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900">CSS Dasar</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Mengatur warna, tipografi, box model, pemosisian elemen, serta dasar tata letak Flexbox dan Grid yang rapi.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-xs font-medium text-slate-500">Level: Pemula</span>
+            <a
+              href="#info-pendaftaran"
+              class="inline-flex items-center rounded-lg bg-blue-700 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+            >
+              Daftar Kelas
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu 3: Tailwind -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">
+                Utility CSS
+              </span>
+              <span class="text-xs font-semibold text-slate-500">120 menit</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900">Tailwind</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Membangun antarmuka modern secara cepat menggunakan utility class Tailwind CSS v4, breakpoint responsif, dan kustomisasi tema.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-xs font-medium text-slate-500">Level: Menengah</span>
+            <a
+              href="#info-pendaftaran"
+              class="inline-flex items-center rounded-lg bg-blue-700 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+            >
+              Daftar Kelas
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu 4: JavaScript -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800">
+                Pemrograman
+              </span>
+              <span class="text-xs font-semibold text-slate-500">120 menit</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900">JavaScript</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Mempelajari variabel, tipe data, percabangan, array method, function, closure, OOP, serta pemrograman asynchronous modern.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-xs font-medium text-slate-500">Level: Menengah</span>
+            <a
+              href="#info-pendaftaran"
+              class="inline-flex items-center rounded-lg bg-blue-700 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+            >
+              Daftar Kelas
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu 5: DOM -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-indigo-100 px-3 py-1 text-xs font-semibold text-indigo-800">
+                Interaktivitas
+              </span>
+              <span class="text-xs font-semibold text-slate-500">90 menit</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900">DOM</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Menyeleksi elemen, menangani event pengguna, serta memperbarui konten halaman secara dinamis tanpa memuat ulang browser.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-xs font-medium text-slate-500">Level: Menengah</span>
+            <a
+              href="#info-pendaftaran"
+              class="inline-flex items-center rounded-lg bg-blue-700 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+            >
+              Daftar Kelas
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu 6: React -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800">
+                Front-End UI
+              </span>
+              <span class="text-xs font-semibold text-slate-500">120 menit</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900">React</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Merancang komponen reusable, mengelola state dan lifecycle dengan hooks, serta mengambil data API secara terstruktur.
+            </p>
+          </div>
+          <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-4">
+            <span class="text-xs font-medium text-slate-500">Level: Lanjutan</span>
+            <a
+              href="#info-pendaftaran"
+              class="inline-flex items-center rounded-lg bg-blue-700 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+            >
+              Daftar Kelas
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Bagian Tujuan Tautan Pendaftaran -->
+    <section
+      id="info-pendaftaran"
+      aria-labelledby="judul-pendaftaran"
+      class="mt-14 rounded-2xl border border-blue-200 bg-blue-50 p-6 sm:p-8 shadow-sm"
+    >
+      <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <div class="max-w-2xl space-y-2">
+          <h2 id="judul-pendaftaran" class="text-2xl font-bold text-blue-950">
+            Informasi Pendaftaran Kelas
+          </h2>
+          <p class="text-sm leading-relaxed text-blue-900/80">
+            Pendaftaran dibuka setiap hari Senin–Jumat pukul 08.00–16.00 WIB di Lab Komputer Fakultas Ilmu Komputer UNAMA
+            atau melalui email panitia. Siapkan NIM aktif dan pilih minimal satu kelas sesuai jadwal Anda.
+          </p>
+        </div>
+        <div class="flex flex-col gap-2 text-sm font-medium text-blue-950 sm:flex-row md:flex-col">
+          <span class="rounded-lg bg-white px-4 py-2 border border-blue-200 shadow-xs">
+            Email: pendaftaran@unama.example.com
+          </span>
+          <span class="rounded-lg bg-white px-4 py-2 border border-blue-200 shadow-xs">
+            Kuota: 30 peserta / kelas
+          </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-6 text-center text-sm text-slate-500 sm:px-6 lg:px-8">
+      &copy; 2026 Katalog Kelas UNAMA Batch 2 — Muhammad Roihan (8040230185)
+    </div>
+  </footer>
+</body>
+</html>

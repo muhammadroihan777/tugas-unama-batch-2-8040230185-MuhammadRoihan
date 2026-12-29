@@ -1,0 +1,21 @@
+$ node perpustakaan.js
+=== 1. Validasi Kode Buku (Static Method) ===
+Validasi BK-001: true
+Validasi ABC: false
+Penolakan kode invalid: Kode buku "ABC" tidak valid (harus berformat BK-001).
+
+=== 2. Daftar Koleksi Buku (Override & Polimorfisme) ===
+BK-001 · Dasar HTML · Fisik · Maksimal 7 hari
+BK-002 · Dasar JavaScript · Digital · Maksimal 3 hari
+BK-003 · Panduan CSS Layout · Fisik · Maksimal 7 hari
+
+=== 3. Alur Peminjaman dan Pengembalian ===
+BK-001 belum dipinjam, pengembalian ditolak.
+BK-001 berhasil dipinjam.
+BK-001 sudah dipinjam.
+BK-001 berhasil dikembalikan.
+BK-001 berhasil dipinjam.
+
+=== 4. Pemeriksaan Prototype ===
+Method publik dibagi lewat prototype: true.
+Prototype instance merujuk BukuFisik.prototype: true.

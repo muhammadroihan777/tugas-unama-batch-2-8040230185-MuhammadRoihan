@@ -1,0 +1,313 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-page: #f1f5f9;
+  --bg-card: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --accent: #1d4ed8;
+  --accent-dark: #1e3a8a;
+  --accent-soft: #dbeafe;
+  --border: #e2e8f0;
+  --focus-ring: #f59e0b;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+  overflow-x: hidden;
+}
+
+/* Lebar kontainer memanfaatkan calc() dikurangi ruang sisi kiri & kanan */
+.container {
+  width: calc(100% - 2rem);
+  max-width: 1160px;
+  margin-inline: auto;
+}
+
+/* Header memakai Flexbox */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border);
+  padding: 1.75rem 0;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.page-title {
+  margin: 0;
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.2;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.55rem;
+}
+
+/* Pseudo-element garis aksen */
+.page-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 72px;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), #0ea5e9);
+}
+
+.page-subtitle {
+  margin: 0.65rem 0 0;
+  max-width: 62ch;
+  color: var(--text-muted);
+}
+
+.header-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.95rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+  background-color: var(--accent-soft);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.nav-link:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Konten utama */
+.main-content {
+  padding: 2rem 0 3rem;
+}
+
+.section-heading {
+  margin: 0 0 1.25rem;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* Pseudo-element aksen di kiri judul bagian */
+.section-heading::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 24px;
+  border-radius: 4px;
+  background-color: var(--accent);
+}
+
+/* Animasi masuk dengan @keyframes */
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Galeri memakai CSS Grid mobile-first (1 kolom < 640px) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  animation: cardEnter 0.55s ease both;
+}
+
+.project-card:nth-child(2) { animation-delay: 0.06s; }
+.project-card:nth-child(3) { animation-delay: 0.12s; }
+.project-card:nth-child(4) { animation-delay: 0.18s; }
+.project-card:nth-child(5) { animation-delay: 0.24s; }
+.project-card:nth-child(6) { animation-delay: 0.30s; }
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #93c5fd;
+  box-shadow: 0 16px 32px rgba(29, 78, 216, 0.14);
+}
+
+.thumb-wrap {
+  overflow: hidden;
+  background-color: #e2e8f0;
+}
+
+/* Seragamkan gambar dengan aspect-ratio dan object-fit */
+.project-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.project-card:hover .project-thumb {
+  transform: scale(1.04);
+}
+
+/* Isi kartu memakai Flexbox agar tautan rata bawah */
+.project-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.2rem 1.25rem 1.35rem;
+}
+
+.project-category {
+  align-self: flex-start;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  border-radius: 999px;
+}
+
+.project-title {
+  margin: 0.65rem 0 0.4rem;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.project-desc {
+  margin: 0 0 1.15rem;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.detail-link {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.55rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--accent);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.detail-link:hover {
+  background-color: var(--accent-dark);
+  transform: translateX(3px);
+}
+
+.detail-link:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.info-banner {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  background-color: #ffffff;
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  color: var(--text-muted);
+}
+
+.info-banner p {
+  margin: 0;
+}
+
+.site-footer {
+  padding: 1.25rem 0 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Breakpoint 2 kolom mulai 640px */
+@media (min-width: 640px) {
+  .container {
+    width: calc(100% - 3rem);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Breakpoint 3 kolom mulai 1024px */
+@media (min-width: 1024px) {
+  .container {
+    width: calc(100% - 4rem);
+  }
+
+  .header-inner {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card,
+  .project-thumb,
+  .detail-link,
+  .nav-link {
+    animation: none;
+    transition: none;
+  }
+}

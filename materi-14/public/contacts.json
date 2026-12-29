@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ct-1",
+    "name": "Andi Pratama",
+    "email": "andi@example.com",
+    "category": "Teman"
+  },
+  {
+    "id": "ct-2",
+    "name": "Dinda Putri",
+    "email": "dinda@example.com",
+    "category": "Kampus"
+  },
+  {
+    "id": "ct-3",
+    "name": "Budi Santoso",
+    "email": "budi@example.com",
+    "category": "Mentor"
+  }
+]

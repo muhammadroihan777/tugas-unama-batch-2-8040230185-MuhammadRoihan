@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checklist Workshop — UNAMA Batch 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <p class="eyebrow">UNAMA Batch 2 · DOM dan Event</p>
+      <h1>Checklist Persiapan Workshop</h1>
+      <p class="subtitle">
+        Tambahkan kebutuhan persiapan workshop, tandai item yang sudah beres, atau hapus item yang tidak diperlukan.
+      </p>
+    </header>
+
+    <section class="panel" aria-label="Formulir dan daftar checklist">
+      <form id="checklist-form" class="checklist-form" novalidate>
+        <label for="item-input" class="sr-only">Judul persiapan workshop</label>
+        <input
+          type="text"
+          id="item-input"
+          name="judul"
+          class="item-input"
+          placeholder="Contoh: Siapkan laptop atau Cek proyektor"
+          autocomplete="off"
+        >
+        <button type="submit" class="btn-add">Tambah</button>
+      </form>
+
+      <p id="form-error" class="form-error" role="alert" aria-live="polite" hidden></p>
+
+      <div class="status-bar">
+        <span id="active-counter" class="active-counter">0 item aktif</span>
+        <span id="total-counter" class="total-counter">Total: 0 item</span>
+      </div>
+
+      <p id="empty-message" class="empty-message">
+        Daftar persiapan masih kosong. Tambahkan item pertama melalui formulir di atas.
+      </p>
+
+      <ul id="checklist-list" class="checklist-list" aria-label="Daftar persiapan workshop"></ul>
+    </section>
+
+    <footer class="app-footer">
+      <p>&copy; 2026 UNAMA Batch 2 — Muhammad Roihan (8040230185)</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

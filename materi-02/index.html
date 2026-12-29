@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran Workshop Web Dasar — UNAMA Batch 2</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #0f172a;
+      background-color: #f8fafc;
+    }
+    header, section, footer {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    header h1 {
+      margin: 0 0 0.35rem;
+    }
+    nav ul {
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0.75rem 0 0;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #1d4ed8;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    nav a:hover, nav a:focus {
+      text-decoration: underline;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+    }
+    caption {
+      text-align: left;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #334155;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 0.65rem 0.75rem;
+      text-align: left;
+    }
+    th {
+      background-color: #eff6ff;
+      color: #1e3a8a;
+    }
+    .media-block {
+      margin-top: 0.75rem;
+      display: grid;
+      gap: 1rem;
+    }
+    audio, video {
+      max-width: 100%;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #0f172a;
+    }
+    audio {
+      width: 100%;
+      background: #f1f5f9;
+    }
+    .form-group {
+      margin-bottom: 1rem;
+    }
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    input[type="text"],
+    input[type="email"],
+    select {
+      width: 100%;
+      padding: 0.6rem 0.75rem;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    fieldset {
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 0.75rem 1rem;
+      margin: 0 0 1rem;
+    }
+    legend {
+      font-weight: 600;
+      padding: 0 0.35rem;
+    }
+    .inline-option {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0.4rem 0;
+    }
+    .inline-option label {
+      display: inline;
+      font-weight: 400;
+      margin: 0;
+    }
+    .actions {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+    button {
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    button[type="submit"] {
+      background-color: #1d4ed8;
+      color: #ffffff;
+    }
+    button[type="reset"] {
+      background-color: #e2e8f0;
+      color: #1e293b;
+    }
+    footer {
+      text-align: center;
+      color: #475569;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Workshop Web Dasar Kampus</h1>
+    <p>Pelatihan intensif HTML semantik, CSS dasar, dan praktik langsung untuk mahasiswa UNAMA Batch 2.</p>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#jadwal">Jadwal Sesi</a></li>
+        <li><a href="#media">Pratinjau Media</a></li>
+        <li><a href="#pendaftaran">Formulir Pendaftaran</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="jadwal">
+      <h2>Jadwal Workshop</h2>
+      <table>
+        <caption>Rangkaian Sesi Workshop Web Dasar (Sabtu, 09.00 – 12.30 WIB)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Waktu</th>
+            <th scope="col">Materi</th>
+            <th scope="col">Fokus Pembelajaran</th>
+            <th scope="col">Lokasi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>09.00 – 10.00</td>
+            <td>HTML</td>
+            <td>Struktur semantik dokumen, tabel, dan aksesibilitas dasar</td>
+            <td>Lab Komputer A</td>
+          </tr>
+          <tr>
+            <td>10.00 – 11.00</td>
+            <td>CSS</td>
+            <td>Pengenalan box model, tipografi, dan tata letak responsif</td>
+            <td>Lab Komputer A</td>
+          </tr>
+          <tr>
+            <td>11.00 – 12.30</td>
+            <td>Praktik</td>
+            <td>Membangun halaman pendaftaran workshop lengkap dengan validasi form</td>
+            <td>Lab Komputer A</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="media">
+      <h2>Media Pengenalan Workshop</h2>
+      <div class="media-block">
+        <div>
+          <h3>Audio Sambutan Singkat</h3>
+          <p>Dengarkan nada pembuka sesi workshop berikut:</p>
+          <audio id="audio-workshop" controls preload="metadata">
+            <source src="assets/salam-workshop.wav" type="audio/wav">
+            Browser Anda tidak mendukung pemutar audio HTML5.
+          </audio>
+        </div>
+
+        <div>
+          <h3>Video Pratinjau Alur Materi</h3>
+          <p>Cuplikan singkat tiga tahapan sesi workshop (HTML, CSS, dan Praktik):</p>
+          <video id="video-workshop" controls preload="metadata" width="480" height="288">
+            <source src="assets/intro-workshop.mp4" type="video/mp4">
+            Browser Anda tidak mendukung pemutar video HTML5.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="pendaftaran">
+      <h2>Formulir Pendaftaran Peserta</h2>
+      <p>Lengkapi seluruh data dummy di bawah ini untuk mencoba validasi bawaan HTML5.</p>
+
+      <form action="terima-kasih.html" method="get">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="Contoh: Muhammad Roihan"
+            minlength="2"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">Alamat Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="contoh@unama.ac.id"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="kelas">Pilihan Kelas</label>
+          <select id="kelas" name="kelas" required>
+            <option value="">-- Pilih kelas workshop --</option>
+            <option value="html-dasar">HTML Semantik &amp; Aksesibilitas</option>
+            <option value="css-layout">CSS Layout &amp; Responsif</option>
+            <option value="fullstack-intro">Pengantar Fullstack Developer</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend>Tipe Peserta</legend>
+          <div class="inline-option">
+            <input type="radio" id="tipe-mahasiswa" name="tipe_peserta" value="mahasiswa" required>
+            <label for="tipe-mahasiswa">Mahasiswa UNAMA</label>
+          </div>
+          <div class="inline-option">
+            <input type="radio" id="tipe-umum" name="tipe_peserta" value="umum">
+            <label for="tipe-umum">Peserta Umum</label>
+          </div>
+        </fieldset>
+
+        <div class="inline-option">
+          <input type="checkbox" id="persetujuan" name="persetujuan" value="setuju" required>
+          <label for="persetujuan">Saya menyetujui tata tertib dan menggunakan data dummy untuk simulasi pendaftaran.</label>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Daftar Sekarang</button>
+          <button type="reset">Bersihkan Form</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Panitia Workshop Web Dasar · UNAMA Batch 2 — Muhammad Roihan (8040230185)</p>
+  </footer>
+</body>
+</html>

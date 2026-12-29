@@ -1,0 +1,35 @@
+$ node pengguna.js 1 --demo
+--- Demo Callback (setTimeout) ---
+1. Mulai antrean callback
+2. Baris sinkron dieksekusi lebih dulu sebelum callback
+3. Callback dijalankan setelah timer 50ms selesai
+--- Demo Promise (.then / .catch / .finally) ---
+[Resolve] Promise resolve: koneksi mock siap.
+[Finally] Demo Promise sukses selesai.
+[Catch] Promise reject: simulasi kegagalan contoh.
+[Finally] Demo Promise gagal tertangani.
+--- Pencarian Pengguna (async/await) ---
+Memuat pengguna 1...
+Nama: Andi Pratama
+Email: andi@example.com
+Pencarian selesai.
+
+$ node pengguna.js 1
+Memuat pengguna 1...
+Nama: Andi Pratama
+Email: andi@example.com
+Pencarian selesai.
+
+$ node pengguna.js 9999
+Memuat pengguna 9999...
+Pengguna tidak ditemukan.
+Pencarian selesai.
+
+$ node pengguna.js abc
+Input tidak valid: "abc" harus berupa bilangan bulat positif.
+Pencarian selesai.
+
+$ node pengguna.js 1 --fail
+Memuat pengguna 1...
+Gangguan request: Gagal terhubung ke server pengguna (simulasi jaringan offline).
+Pencarian selesai.

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Proyek Mahasiswa — UNAMA Batch 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand">
+        <p class="eyebrow">UNAMA Batch 2 · Muhammad Roihan</p>
+        <h1 class="page-title">Galeri Proyek Mahasiswa</h1>
+        <p class="page-subtitle">
+          Kumpulan enam karya web responsif dengan CSS Grid, Flexbox, rasio gambar seragam, dan interaksi halus.
+        </p>
+      </div>
+      <nav class="header-nav" aria-label="Navigasi galeri">
+        <a href="#daftar-proyek" class="nav-link">Semua Proyek</a>
+        <a href="#catatan-responsif" class="nav-link">Info Layout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="daftar-proyek" aria-labelledby="judul-galeri">
+      <h2 id="judul-galeri" class="section-heading">Karya Pilihan (6 Proyek)</h2>
+
+      <div class="gallery-grid">
+        <article class="project-card" id="detail-portofolio">
+          <div class="thumb-wrap">
+            <img
+              src="assets/proyek-portofolio.jpg"
+              alt="Pratinjau proyek Portofolio Mahasiswa"
+              class="project-thumb"
+              width="800"
+              height="500"
+            >
+          </div>
+          <div class="project-body">
+            <span class="project-category">HTML &amp; CSS</span>
+            <h3 class="project-title">Portofolio</h3>
+            <p class="project-desc">
+              Halaman profil mahasiswa lengkap dengan biodata, keterampilan, target belajar, dan tautan kontak.
+            </p>
+            <a href="#detail-portofolio" class="detail-link">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="project-card" id="detail-katalog">
+          <div class="thumb-wrap">
+            <img
+              src="assets/proyek-katalog.jpg"
+              alt="Pratinjau proyek Katalog Kelas Online"
+              class="project-thumb"
+              width="800"
+              height="500"
+            >
+          </div>
+          <div class="project-body">
+            <span class="project-category">UI Layout</span>
+            <h3 class="project-title">Katalog</h3>
+            <p class="project-desc">
+              Daftar kelas pelatihan web dengan struktur kartu informatif, durasi belajar, dan tata letak fleksibel.
+            </p>
+            <a href="#detail-katalog" class="detail-link">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="project-card" id="detail-quiz">
+          <div class="thumb-wrap">
+            <img
+              src="assets/proyek-quiz.jpg"
+              alt="Pratinjau proyek Aplikasi Quiz Interaktif"
+              class="project-thumb"
+              width="800"
+              height="500"
+            >
+          </div>
+          <div class="project-body">
+            <span class="project-category">Web App</span>
+            <h3 class="project-title">Quiz</h3>
+            <p class="project-desc">
+              Antarmuka latihan soal pilihan ganda dengan penanda progres pertanyaan dan umpan balik skor instan.
+            </p>
+            <a href="#detail-quiz" class="detail-link">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="project-card" id="detail-form">
+          <div class="thumb-wrap">
+            <img
+              src="assets/proyek-form.jpg"
+              alt="Pratinjau proyek Form Kontak dan Validasi"
+              class="project-thumb"
+              width="800"
+              height="500"
+            >
+          </div>
+          <div class="project-body">
+            <span class="project-category">HTML5 Form</span>
+            <h3 class="project-title">Form Kontak</h3>
+            <p class="project-desc">
+              Formulir pesan dan pendaftaran workshop yang mengutamakan label aksesibel serta validasi bawaan browser.
+            </p>
+            <a href="#detail-form" class="detail-link">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="project-card" id="detail-galeri">
+          <div class="thumb-wrap">
+            <img
+              src="assets/proyek-galeri.jpg"
+              alt="Pratinjau proyek Galeri Foto Kampus"
+              class="project-thumb"
+              width="800"
+              height="500"
+            >
+          </div>
+          <div class="project-body">
+            <span class="project-category">CSS Grid</span>
+            <h3 class="project-title">Galeri Foto</h3>
+            <p class="project-desc">
+              Tampilan dokumentasi kegiatan kampus dengan proporsi gambar konsisten memakai aspect-ratio dan object-fit.
+            </p>
+            <a href="#detail-galeri" class="detail-link">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="project-card" id="detail-kasir">
+          <div class="thumb-wrap">
+            <img
+              src="assets/proyek-kasir.jpg"
+              alt="Pratinjau proyek Sistem Kasir Kantin"
+              class="project-thumb"
+              width="800"
+              height="500"
+            >
+          </div>
+          <div class="project-body">
+            <span class="project-category">JavaScript</span>
+            <h3 class="project-title">Kasir</h3>
+            <p class="project-desc">
+              Simulasi perhitungan belanja kantin dengan validasi kuantitas, diskon anggota, dan ringkasan struk otomatis.
+            </p>
+            <a href="#detail-kasir" class="detail-link">Lihat Detail</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="catatan-responsif" class="info-banner" aria-label="Ringkasan breakpoint">
+      <p>
+        <strong>Breakpoint responsif:</strong> Ponsel (&lt;640 px) 1 kolom · Tablet (≥640 px) 2 kolom · Desktop (≥1024 px) 3 kolom.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Galeri Proyek Mahasiswa · UNAMA Batch 2 — Muhammad Roihan (8040230185)</p>
+    </div>
+  </footer>
+</body>
+</html>

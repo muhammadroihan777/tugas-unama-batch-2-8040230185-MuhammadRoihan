@@ -1,0 +1,235 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.55;
+  color: #0f172a;
+  background: linear-gradient(145deg, #eff6ff 0%, #f8fafc 55%, #f0fdfa 100%);
+  padding: 2rem 1rem 3rem;
+}
+
+.app-container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.greeting-banner {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 12px 26px rgba(30, 58, 138, 0.16);
+}
+
+.greeting-eyebrow {
+  margin: 0 0 0.25rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #bfdbfe;
+}
+
+.greeting-banner h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.8rem;
+}
+
+.greeting-sub {
+  margin: 0;
+  color: #dbeafe;
+  font-size: 0.96rem;
+}
+
+.section-title {
+  margin: 0 0 0.9rem;
+  font-size: 1.15rem;
+  color: #0f172a;
+}
+
+.mentor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.mentor-card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+.mentor-card--featured {
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.12);
+}
+
+.mentor-badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 999px;
+  background-color: #dbeafe;
+  color: #1e40af;
+  margin-bottom: 0.6rem;
+}
+
+.mentor-name {
+  margin: 0 0 0.2rem;
+  font-size: 1.2rem;
+}
+
+.mentor-topic {
+  margin: 0 0 0.5rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #0f766e;
+}
+
+.mentor-bio {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.timer-section {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+}
+
+.timer-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.timer-box {
+  padding: 1.25rem;
+  border-radius: 12px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.timer-label {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #475569;
+}
+
+.timer-display {
+  margin: 0.35rem 0;
+  font-size: 2.75rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: #1e3a8a;
+}
+
+.timer-status {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.timer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.custom-btn {
+  padding: 0.6rem 1.15rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.18s ease, opacity 0.18s ease, border-color 0.18s ease;
+}
+
+.custom-btn:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.custom-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.custom-btn--primary {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.custom-btn--primary:hover:not(:disabled) {
+  background-color: #1e40af;
+}
+
+.custom-btn--secondary {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+.custom-btn--secondary:hover:not(:disabled) {
+  background-color: #e2e8f0;
+}
+
+.custom-btn--warning {
+  background-color: #fef3c7;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+
+.custom-btn--warning:hover:not(:disabled) {
+  background-color: #fde68a;
+}
+
+.custom-btn--danger {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-color: #fca5a5;
+}
+
+.custom-btn--danger:hover:not(:disabled) {
+  background-color: #fecaca;
+}
+
+.timer-hidden-note {
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.92rem;
+  color: #64748b;
+  background-color: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+}
+
+.app-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #64748b;
+}

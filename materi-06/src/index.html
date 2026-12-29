@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pendaftaran Terang/Gelap — UNAMA Batch 2</title>
+  <link rel="stylesheet" href="./output.css">
+</head>
+<body class="min-h-screen bg-surface text-slate-900 transition-colors duration-200 dark:bg-surface-dark dark:text-slate-100 antialiased">
+  <div class="mx-auto max-w-2xl px-4 py-10 sm:px-6 lg:py-14">
+    <!-- Header & Tombol Pengalih Tema -->
+    <header class="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-brand dark:text-sky-400">
+          UNAMA Batch 2 · Tailwind CSS Lanjutan
+        </p>
+        <h1 class="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+          Form Pendaftaran Kelas
+        </h1>
+      </div>
+
+      <button
+        type="button"
+        id="theme-toggle"
+        aria-pressed="false"
+        class="inline-flex w-fit items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-xs transition hover:border-brand hover:text-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-sky-400 dark:hover:text-sky-300 dark:focus-visible:ring-sky-400 dark:focus-visible:ring-offset-slate-900"
+      >
+        <span id="theme-label">Mode Gelap</span>
+      </button>
+    </header>
+
+    <!-- Kartu Form -->
+    <main class="rounded-2xl border border-slate-200 bg-white p-6 shadow-md transition-colors duration-200 dark:border-slate-700 dark:bg-slate-900 sm:p-8">
+      <p class="mb-6 text-sm text-slate-600 dark:text-slate-300">
+        Lengkapi data pendaftaran di bawah ini. Pilihan kelas yang kuotanya penuh otomatis dinonaktifkan.
+      </p>
+
+      <form id="registration-form" class="space-y-6">
+        <!-- Nama -->
+        <div>
+          <label for="nama" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">
+            Nama Lengkap <span class="text-rose-600 dark:text-rose-400">*</span>
+          </label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            required
+            minlength="2"
+            placeholder="Contoh: Muhammad Roihan"
+            class="mt-1.5 block w-full rounded-lg border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-xs transition hover:border-slate-400 focus-visible:border-brand focus-visible:ring-2 focus-visible:ring-brand dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:placeholder:text-slate-400 dark:hover:border-slate-500 dark:focus-visible:border-sky-400 dark:focus-visible:ring-sky-400"
+          >
+        </div>
+
+        <!-- Email dengan pesan bantuan dan varian invalid: -->
+        <div>
+          <label for="email" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">
+            Alamat Email <span class="text-rose-600 dark:text-rose-400">*</span>
+          </label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="nama@unama.ac.id"
+            aria-describedby="email-help"
+            class="peer mt-1.5 block w-full rounded-lg border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-xs transition hover:border-slate-400 focus-visible:border-brand focus-visible:ring-2 focus-visible:ring-brand not-placeholder-shown:invalid:border-rose-500 not-placeholder-shown:invalid:bg-rose-50 not-placeholder-shown:invalid:text-rose-700 not-placeholder-shown:invalid:focus:border-rose-500 not-placeholder-shown:invalid:focus:ring-rose-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:placeholder:text-slate-400 dark:hover:border-slate-500 dark:focus-visible:border-sky-400 dark:focus-visible:ring-sky-400 dark:not-placeholder-shown:invalid:border-rose-400 dark:not-placeholder-shown:invalid:bg-rose-950/40 dark:not-placeholder-shown:invalid:text-rose-200"
+          >
+          <p id="email-help" class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+            Gunakan format email yang valid, misalnya <code>nama@unama.ac.id</code>.
+          </p>
+          <p class="mt-1 hidden text-xs font-medium text-rose-600 peer-not-placeholder-shown:peer-invalid:block dark:text-rose-400">
+            Format email belum valid. Pastikan menyertakan domain setelah tanda <code>@</code>.
+          </p>
+        </div>
+
+        <!-- Pilihan Kelas (termasuk 1 opsi kuota penuh disabled) -->
+        <fieldset class="space-y-3">
+          <legend class="text-sm font-semibold text-slate-800 dark:text-slate-200">
+            Pilihan Kelas <span class="text-rose-600 dark:text-rose-400">*</span>
+          </legend>
+
+          <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <label class="flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 transition hover:border-brand hover:bg-blue-50/50 has-[:checked]:border-brand has-[:checked]:bg-blue-50 dark:border-slate-700 dark:bg-slate-800/70 dark:hover:border-sky-400 dark:has-[:checked]:border-sky-400 dark:has-[:checked]:bg-sky-950/40">
+              <input
+                type="radio"
+                name="kelas"
+                value="html-css"
+                required
+                class="mt-0.5 border-slate-400 text-brand focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:border-slate-500 dark:bg-slate-700 dark:focus-visible:ring-sky-400 dark:focus-visible:ring-offset-slate-900"
+              >
+              <span>
+                <span class="block text-sm font-semibold text-slate-900 dark:text-white">HTML &amp; CSS</span>
+                <span class="block text-xs text-slate-600 dark:text-slate-300">Tersedia · 12 kursi tersisa</span>
+              </span>
+            </label>
+
+            <label class="flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 transition hover:border-brand hover:bg-blue-50/50 has-[:checked]:border-brand has-[:checked]:bg-blue-50 dark:border-slate-700 dark:bg-slate-800/70 dark:hover:border-sky-400 dark:has-[:checked]:border-sky-400 dark:has-[:checked]:bg-sky-950/40">
+              <input
+                type="radio"
+                name="kelas"
+                value="tailwind"
+                class="mt-0.5 border-slate-400 text-brand focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:border-slate-500 dark:bg-slate-700 dark:focus-visible:ring-sky-400 dark:focus-visible:ring-offset-slate-900"
+              >
+              <span>
+                <span class="block text-sm font-semibold text-slate-900 dark:text-white">Tailwind CSS</span>
+                <span class="block text-xs text-slate-600 dark:text-slate-300">Tersedia · 8 kursi tersisa</span>
+              </span>
+            </label>
+
+            <label class="flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 transition hover:border-brand hover:bg-blue-50/50 has-[:checked]:border-brand has-[:checked]:bg-blue-50 dark:border-slate-700 dark:bg-slate-800/70 dark:hover:border-sky-400 dark:has-[:checked]:border-sky-400 dark:has-[:checked]:bg-sky-950/40">
+              <input
+                type="radio"
+                name="kelas"
+                value="javascript"
+                class="mt-0.5 border-slate-400 text-brand focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:border-slate-500 dark:bg-slate-700 dark:focus-visible:ring-sky-400 dark:focus-visible:ring-offset-slate-900"
+              >
+              <span>
+                <span class="block text-sm font-semibold text-slate-900 dark:text-white">JavaScript</span>
+                <span class="block text-xs text-slate-600 dark:text-slate-300">Tersedia · 5 kursi tersisa</span>
+              </span>
+            </label>
+
+            <!-- Opsi Kuota Penuh (disabled) -->
+            <label class="flex cursor-not-allowed items-start gap-3 rounded-xl border border-dashed border-slate-300 bg-slate-100 p-3.5 opacity-65 dark:border-slate-700 dark:bg-slate-800/40">
+              <input
+                type="radio"
+                id="kelas-react"
+                name="kelas"
+                value="react"
+                disabled
+                class="peer mt-0.5 border-slate-300 text-slate-400 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:opacity-60 dark:border-slate-600 dark:disabled:bg-slate-700"
+              >
+              <span class="peer-disabled:cursor-not-allowed">
+                <span class="flex items-center gap-2 text-sm font-semibold text-slate-500 dark:text-slate-400">
+                  React
+                  <span class="rounded bg-rose-100 px-1.5 py-0.5 text-[11px] font-bold text-rose-700 dark:bg-rose-900/60 dark:text-rose-300">
+                    Penuh
+                  </span>
+                </span>
+                <span class="block text-xs text-slate-500 dark:text-slate-400">Kuota penuh · tidak dapat dipilih</span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Checkbox Persetujuan -->
+        <div class="rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-800/60">
+          <div class="flex items-start gap-3">
+            <input
+              type="checkbox"
+              id="persetujuan"
+              name="persetujuan"
+              required
+              class="mt-0.5 rounded border-slate-400 text-accent focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 dark:border-slate-500 dark:bg-slate-700 dark:focus-visible:ring-offset-slate-900"
+            >
+            <label for="persetujuan" class="text-sm leading-snug text-slate-700 dark:text-slate-200">
+              Saya menyetujui aturan kelas dan memastikan data yang diisi sudah benar.
+            </label>
+          </div>
+        </div>
+
+        <!-- Status Umpan Balik Form -->
+        <div
+          id="form-feedback"
+          role="status"
+          aria-live="polite"
+          class="hidden rounded-lg border px-4 py-3 text-sm font-medium"
+        ></div>
+
+        <!-- Tombol Aksi -->
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <button
+            type="submit"
+            class="inline-flex items-center justify-center rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition hover:bg-brand-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:focus-visible:ring-sky-400 dark:focus-visible:ring-offset-slate-900"
+          >
+            Kirim Pendaftaran
+          </button>
+          <button
+            type="reset"
+            class="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-400 focus-visible:ring-offset-2 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 dark:focus-visible:ring-offset-slate-900"
+          >
+            Reset
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="mt-6 text-center text-xs text-slate-500 dark:text-slate-400">
+      &copy; 2026 UNAMA Batch 2 — Muhammad Roihan (8040230185)
+    </footer>
+  </div>
+
+  <script>
+    const htmlEl = document.documentElement;
+    const toggleBtn = document.getElementById('theme-toggle');
+    const themeLabel = document.getElementById('theme-label');
+    const form = document.getElementById('registration-form');
+    const feedback = document.getElementById('form-feedback');
+
+    function syncThemeButton() {
+      const isDark = htmlEl.classList.contains('dark');
+      toggleBtn.setAttribute('aria-pressed', String(isDark));
+      themeLabel.textContent = isDark ? 'Mode Terang' : 'Mode Gelap';
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      syncThemeButton();
+    });
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) {
+        feedback.className = 'rounded-lg border border-rose-300 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-800 dark:bg-rose-950/60 dark:text-rose-200';
+        feedback.textContent = 'Periksa kembali isian yang wajib diisi atau format email yang belum valid.';
+        return;
+      }
+      const data = new FormData(form);
+      feedback.className = 'rounded-lg border border-emerald-300 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200';
+      feedback.textContent = `Pendaftaran berhasil disimulasikan untuk ${data.get('nama')} (${data.get('email')}) pada kelas ${data.get('kelas')}.`;
+    });
+
+    form.addEventListener('reset', () => {
+      feedback.className = 'hidden rounded-lg border px-4 py-3 text-sm font-medium';
+      feedback.textContent = '';
+    });
+
+    syncThemeButton();
+  </script>
+</body>
+</html>
